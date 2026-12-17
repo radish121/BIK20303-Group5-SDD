@@ -1,3 +1,5 @@
+// inventory management module
+
 START
 
 DISPLAY inventory list
