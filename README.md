@@ -43,6 +43,12 @@ The Mirzas Enterprise Sales Management System is designed for a grocery store to
  To control system access based on user roles.
 
 
+tasnimnom-20-patch-1
 # Chapter 9 
 Status: Updated by Tasnim - Dashboard module and folder structure completed.
 Software Design Documentation
+# Chapter 9 Status: Updated by Tasnim - Dashboard module and folder structure completed.
+Software Design Documentation - Any words
+
+
+main
