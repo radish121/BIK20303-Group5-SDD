@@ -3,11 +3,11 @@ Mirzas Enterprise Sales Management System
 
 # Team Members: 
 MAISARAH BINTI HAMRIZAL (CI250127)
-≤br≥≤/br≥
+≤br≥
 SITI NUR SYUHAIDA BINTI FARIZAD (CI250054)
-≤br≥≤/br≥
+≤br≥
 AINAA NABILA BINTI MOHAMED SHAM (250081)
-≤br≥≤/br≥
+≤br≥
 TASNIM MOHAMED IBRAHIM HASSAN (AI250030)
 
 # Project Description
