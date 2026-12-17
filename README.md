@@ -2,6 +2,8 @@
 # Project Name
 Mirzas Enterprise Sales Management System
 
+Project status: Almost done
+
 # Team Members: 
 MAISARAH BINTI HAMRIZAL (CI250127)
 
