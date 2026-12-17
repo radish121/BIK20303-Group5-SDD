@@ -2,6 +2,7 @@
 # Project Name
 Mirzas Enterprise Sales Management System
 
+Project status: Almost done
 Project status: In Progress
 
 # Team Members: 
