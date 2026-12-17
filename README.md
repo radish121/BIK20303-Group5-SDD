@@ -1,6 +1,12 @@
 # BIK20303-Group5-SDD
 Mirzas Enterprise Sales Management System
 
+# Team Members: 
+MAISARAH BINTI HAMRIZAL (CI250127)
+SITI NUR SYUHAIDA BINTI FARIZAD (CI250054)
+AINAA NABILA BINTI MOHAMED SHAM (250081)
+TASNIM MOHAMED IBRAHIM HASSAN (AI250030)
+
 # Project Description
 The Mirzas Enterprise Sales Management System is designed for a grocery store to make daily sales activities easier and more organized.
 
@@ -13,11 +19,6 @@ The Mirzas Enterprise Sales Management System is designed for a grocery store to
  To help the owner manage products and inventory.
  To control system access based on user roles.
 
-# Team Members: 
-MAISARAH BINTI HAMRIZAL (CI250127)
-SITI NUR SYUHAIDA BINTI FARIZAD (CI250054)
-AINAA NABILA BINTI MOHAMED SHAM (250081)
-TASNIM MOHAMED IBRAHIM HASSAN (AI250030)
 
 # Chapter 9
 Software Design Documentation
