@@ -39,6 +39,39 @@ The system allows staff to log in, enter product codes and quantities, calculate
 ### 4.2 Dashboard
 ### 4.3 Product Management
 ### 4.4 Inventory Management
+PROCEDURE AdjustStock(productCode, adjustmentType, quantity)
+    INPUT: productCode (String), adjustmentType (String), quantity (Integer)
+    OUTPUT: updatedProduct OR ErrorMessage
+    IF productCode IS EMPTY OR adjustmentType IS EMPTY OR quantity IS EMPTY THEN
+        RETURN "Error: All fields are required"
+    END IF
+    IF quantity <= 0 THEN
+        RETURN "Error: Quantity must be greater than 0"
+    END IF
+    productRecord <- QueryDatabase(productCode)
+    IF productRecord EXISTS THEN
+        IF adjustmentType = "Add Stock" THEN
+            newStock <- productRecord.currentStock + quantity
+        END IF
+        UpdateDatabase(productCode, newStock)
+        status <- GetStockStatus(newStock, productRecord.minimumStock)
+        RETURN updatedProduct(productCode, newStock, status)
+    ELSE
+        RETURN "Error: Product not found"
+    END IF
+END PROCEDURE
+
+PROCEDURE GetStockStatus(currentStock, minimumStock)
+    INPUT: currentStock (Integer), minimumStock (Integer)
+    OUTPUT: status (String)
+    IF currentStock = 0 THEN
+        RETURN "Out of Stock"
+    ELSE IF currentStock <= minimumStock THEN
+        RETURN "Low Stock"
+    ELSE
+        RETURN "In Stock"
+    END IF
+END PROCEDURE
 
 ## 5. Database Design
 
