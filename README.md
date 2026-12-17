@@ -16,6 +16,9 @@ TASNIM MOHAMED IBRAHIM HASSAN (AI250030)
 # Project Description
 The Mirzas Enterprise Sales Management System is designed for a grocery store to make daily sales activities easier and more organized.
 
+# Scope
+The Mirzas Enterprise Sales Management System is designed for a grocery store to make daily sales activities easier and more organized. The system allows staff to log in, enter product codes and quantities, calculate purchase totals, and process customer payments using cash or QR payment. It also calculates the change for cash payments and saves completed transactions in the database. The owner can access the dashboard to view daily sales information, check previous transactions, and filter sales records by date. The system also provides product and inventory management to help the owner manage product information and stock quantities.
+
 # Objectives
  To make the sales process faster and easier.
 
