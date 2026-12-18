@@ -52,6 +52,65 @@ END IF
 END
 ### 4.2 Dashboard
 ### 4.3 Product Management
+BEGIN
+
+    DISPLAY Product Management Page
+    DISPLAY Product List
+
+    WHILE Admin is logged in
+
+        IF Admin selects "Search Product" THEN
+            INPUT searchKeyword
+            SEARCH product by name or product code
+            DISPLAY matching products
+        END IF
+
+        IF Admin selects "Add Product" THEN
+            DISPLAY Add Product Form
+
+            INPUT productName
+            INPUT productCode
+            INPUT productCategory
+            INPUT unitPrice
+            INPUT stockQuantity
+
+            IF all fields are valid THEN
+                SAVE new product
+                DISPLAY updated Product List
+            ELSE
+                DISPLAY error message
+            END IF
+        END IF
+
+        IF Admin selects "Edit Product" THEN
+            SELECT product
+            DISPLAY existing product details
+
+            INPUT updated product details
+
+            IF details are valid THEN
+                UPDATE product information
+                DISPLAY updated Product List
+            ELSE
+                DISPLAY error message
+            END IF
+        END IF
+
+        IF Admin selects "Delete Product" THEN
+            SELECT product
+            DISPLAY deletion confirmation
+
+            IF Admin confirms deletion THEN
+                DELETE selected product
+                DISPLAY updated Product List
+            ELSE
+                CANCEL deletion
+            END IF
+        END IF
+
+    END WHILE
+
+END
 ### 4.4 Inventory Management
 PROCEDURE AdjustStock(productCode, adjustmentType, quantity)
     INPUT: productCode (String), adjustmentType (String), quantity (Integer)
